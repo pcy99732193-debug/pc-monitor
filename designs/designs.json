@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-10",
   "default": "tactical",
-  "maxInstalled": 9,
+  "maxInstalled": 20,
   "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
   "designs": [
     {
@@ -89,6 +89,159 @@
       "size": 17920,
       "sha256": "7f25fe557d1f2b2bf8a543bbbf0c84289271dfb546e2cd0206e2bc091c0613e3",
       "accent": "#4fb4d8"
+    },
+    {
+      "id": "cyberpunk",
+      "no": 6,
+      "name": {
+        "ko": "Cyberpunk",
+        "en": "Cyberpunk"
+      },
+      "desc": {
+        "ko": "사이버펑크 네온, 각진 패널",
+        "en": "Cyberpunk neon with angular panels"
+      },
+      "file": "cyberpunk.html",
+      "version": 1,
+      "size": 26639,
+      "sha256": "206b1faa45591419c59ebfe6fe97349b5006749d4924af615ebd5be642f2fb7f",
+      "accent": "#00f0ff"
+    },
+    {
+      "id": "colortiles",
+      "no": 7,
+      "name": {
+        "ko": "Color Tiles",
+        "en": "Color Tiles"
+      },
+      "desc": {
+        "ko": "알록달록 컬러 타일",
+        "en": "Bold colorful tiles"
+      },
+      "file": "colortiles.html",
+      "version": 1,
+      "size": 25967,
+      "sha256": "75453d6ea2fb5f8e13a1311cb779b529c8f640cdf31a8d01a0be43a980a55552",
+      "accent": "#ff4d6d"
+    },
+    {
+      "id": "greenlcd",
+      "no": 8,
+      "name": {
+        "ko": "Green LCD",
+        "en": "Green LCD"
+      },
+      "desc": {
+        "ko": "초록 7세그먼트 LCD",
+        "en": "Green 7-segment LCD"
+      },
+      "file": "greenlcd.html",
+      "version": 1,
+      "size": 25858,
+      "sha256": "0bf1dcae1f49f77a57f857cb1fa9508840553198a3d52002b38e901fb8951a42",
+      "accent": "#7dff2a"
+    },
+    {
+      "id": "chunky",
+      "no": 9,
+      "name": {
+        "ko": "Chunky",
+        "en": "Chunky"
+      },
+      "desc": {
+        "ko": "굵은 숫자 중심 레이아웃",
+        "en": "Chunky big-number layout"
+      },
+      "file": "chunky.html",
+      "version": 1,
+      "size": 25925,
+      "sha256": "1041ce0c380a6105ffdf948b88fa09816fa4a25613cbeb2abac141e309358e3d",
+      "accent": "#2f7bff"
+    },
+    {
+      "id": "orangedial",
+      "no": 10,
+      "name": {
+        "ko": "Orange Dial",
+        "en": "Orange Dial"
+      },
+      "desc": {
+        "ko": "오렌지 다이얼 게이지",
+        "en": "Orange dial gauges"
+      },
+      "file": "orangedial.html",
+      "version": 1,
+      "size": 28101,
+      "sha256": "a1d0599cb5bbd946bfcb8f4aa356f0a11f2c2d9653f2d41a3117fe61c3e3fdb3",
+      "accent": "#ff6a2a"
+    },
+    {
+      "id": "skyslab",
+      "no": 11,
+      "name": {
+        "ko": "Sky Slab",
+        "en": "Sky Slab"
+      },
+      "desc": {
+        "ko": "하늘빛 얇은 숫자",
+        "en": "Sky-blue light numerals"
+      },
+      "file": "skyslab.html",
+      "version": 1,
+      "size": 26863,
+      "sha256": "358f96aa053e2da532d5aa91c488d2e24eb8ca74995b79c6133ecdecfbf6188a",
+      "accent": "#8fb4ff"
+    },
+    {
+      "id": "badgedots",
+      "no": 12,
+      "name": {
+        "ko": "Badge Dots",
+        "en": "Badge Dots"
+      },
+      "desc": {
+        "ko": "큰 시계 숫자와 컬러 배지",
+        "en": "Big clock digits with color badges"
+      },
+      "file": "badgedots.html",
+      "version": 1,
+      "size": 25834,
+      "sha256": "53398b5396f32f9d27e71057c524bd01e07205f90e2c4e426f8acfafbf9e5a88",
+      "accent": "#2f8bff"
+    },
+    {
+      "id": "monopanel",
+      "no": 13,
+      "name": {
+        "ko": "Mono Panel",
+        "en": "Mono Panel"
+      },
+      "desc": {
+        "ko": "차분한 시계형 모노 패널",
+        "en": "Calm clock-style mono panel"
+      },
+      "file": "monopanel.html",
+      "version": 1,
+      "size": 27093,
+      "sha256": "14dd95018d136916587d0674c07626470303e51eeaeb7c21202bc95936f0d77a",
+      "accent": "#6ee0ff"
+    },
+    {
+      "id": "cyanduo",
+      "no": 14,
+      "name": {
+        "ko": "Cyan Duo",
+        "en": "Cyan Duo"
+      },
+      "desc": {
+        "ko": "시안 듀얼 링 게이지",
+        "en": "Cyan dual ring gauges"
+      },
+      "file": "cyanduo.html",
+      "version": 1,
+      "size": 27698,
+      "sha256": "f0a48dd07957eabe23fa941f0900170f6d0253963506388c717e75d760a42de9",
+      "accent": "#2fe8ff"
     }
   ]
 }
