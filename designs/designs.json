@@ -1,349 +1,349 @@
 {
- "schema": 1,
- "default": "tactical",
- "maxInstalled": 20,
- "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
- "updated": "2026-12-10",
- "designs": [
-  {
-   "id": "tactical",
-   "no": 1,
-   "name": {
-    "ko": "Tactical LCD",
-    "en": "Tactical LCD"
-   },
-   "desc": {
-    "ko": "또렷한 흑백 LCD 감성",
-    "en": "Crisp black-and-white LCD look"
-   },
-   "file": "tactical.html",
-   "version": 3,
-   "size": 50146,
-   "sha256": "7f2b76ffa78b023b335f1fb7906921d2f318279d4c522d78a05e178c114ee583",
-   "accent": "#e8e8e8"
-  },
-  {
-   "id": "neon",
-   "no": 2,
-   "name": {
-    "ko": "Neon Green",
-    "en": "Neon Green"
-   },
-   "desc": {
-    "ko": "야간에 어울리는 형광 그린",
-    "en": "Glowing green for the night"
-   },
-   "file": "neon.html",
-   "version": 3,
-   "size": 49234,
-   "sha256": "a1700cb85900d736e1e15588f65acf1a19cca012621070c3d362a18f2bcc52f1",
-   "accent": "#7dffb0"
-  },
-  {
-   "id": "daynight",
-   "no": 3,
-   "name": {
-    "ko": "Day / Night",
-    "en": "Day / Night"
-   },
-   "desc": {
-    "ko": "큼직한 숫자, 낮밤 테마 전환",
-    "en": "Big numbers, day/night themes"
-   },
-   "file": "daynight.html",
-   "version": 3,
-   "size": 49384,
-   "sha256": "cb006846aba9bebc9512df370d4cd8d11b42383045f51d1ef8a1e93661a1077d",
-   "accent": "#d6256a"
-  },
-  {
-   "id": "rings",
-   "no": 4,
-   "name": {
-    "ko": "Ring Gauge",
-    "en": "Ring Gauge"
-   },
-   "desc": {
-    "ko": "링 게이지와 60초 그래프",
-    "en": "Ring gauges and a 60s graph"
-   },
-   "file": "rings.html",
-   "version": 3,
-   "size": 50687,
-   "sha256": "0718df1f560fddff6919a798a37650adb4b2d856bd4b3df6ebcab7fb8012f37f",
-   "accent": "#e0912a"
-  },
-  {
-   "id": "atmos",
-   "no": 5,
-   "name": {
-    "ko": "Atmos",
-    "en": "Atmos"
-   },
-   "desc": {
-    "ko": "날씨 앱 같은 부드러운 화면",
-    "en": "A soft, weather-app style screen"
-   },
-   "file": "atmos.html",
-   "version": 3,
-   "size": 49962,
-   "sha256": "8e809bc73bc8228b870912fa14a7ef425b577b24158feb524a5d1c75437e4afe",
-   "accent": "#4fb4d8"
-  },
-  {
-   "id": "cyberpunk",
-   "no": 6,
-   "name": {
-    "ko": "Cyberpunk",
-    "en": "Cyberpunk"
-   },
-   "desc": {
-    "ko": "네온 사이버펑크 계기판",
-    "en": "Neon cyberpunk cluster"
-   },
-   "file": "cyberpunk.html",
-   "version": 3,
-   "size": 50849,
-   "sha256": "ab458042d29cf9605e9433db1de84b81735f037030f8a204f2a2e24b6f933c53",
-   "accent": "#b46bff"
-  },
-  {
-   "id": "colortiles",
-   "no": 7,
-   "name": {
-    "ko": "Color Tiles",
-    "en": "Color Tiles"
-   },
-   "desc": {
-    "ko": "알록달록 컬러 타일",
-    "en": "Colorful tiles"
-   },
-   "file": "colortiles.html",
-   "version": 3,
-   "size": 49765,
-   "sha256": "03a924f16e8e760c019f709f10ada2b8d82fbeca86d9d3f489d4f1eb32f59aaa",
-   "accent": "#ff9f43"
-  },
-  {
-   "id": "greenlcd",
-   "no": 8,
-   "name": {
-    "ko": "Green LCD",
-    "en": "Green LCD"
-   },
-   "desc": {
-    "ko": "초록 7세그먼트 LCD",
-    "en": "Green 7-segment LCD"
-   },
-   "file": "greenlcd.html",
-   "version": 3,
-   "size": 49446,
-   "sha256": "b27f208e69c16ab7461aa33e2b544db858b8d20eacb3d030759c0d12aadea979",
-   "accent": "#9be15d"
-  },
-  {
-   "id": "chunky",
-   "no": 9,
-   "name": {
-    "ko": "Chunky",
-    "en": "Chunky"
-   },
-   "desc": {
-    "ko": "굵직한 큰 숫자",
-    "en": "Big chunky numbers"
-   },
-   "file": "chunky.html",
-   "version": 3,
-   "size": 50426,
-   "sha256": "a094425eda1ba16d286e4b5adc4116f35c82c48d66b580ea09348775f4d93613",
-   "accent": "#ffd166"
-  },
-  {
-   "id": "orangedial",
-   "no": 10,
-   "name": {
-    "ko": "Orange Dial",
-    "en": "Orange Dial"
-   },
-   "desc": {
-    "ko": "오렌지 다이얼 게이지",
-    "en": "Orange dial gauges"
-   },
-   "file": "orangedial.html",
-   "version": 3,
-   "size": 52581,
-   "sha256": "9f667f1e57f8ee5c8963a5774ae6a5ae432a1fbbcbfac150fe742797218c0a56",
-   "accent": "#ff7a2f"
-  },
-  {
-   "id": "skyslab",
-   "no": 11,
-   "name": {
-    "ko": "Sky Slab",
-    "en": "Sky Slab"
-   },
-   "desc": {
-    "ko": "하늘색 슬랩 위젯",
-    "en": "Sky-blue slab widgets"
-   },
-   "file": "skyslab.html",
-   "version": 3,
-   "size": 51389,
-   "sha256": "095e86c9d6196fbd3e8bc684f46425e898c4aa08cd2f853045134c473d827403",
-   "accent": "#5bb8ff"
-  },
-  {
-   "id": "badgedots",
-   "no": 12,
-   "name": {
-    "ko": "Badge Dots",
-    "en": "Badge Dots"
-   },
-   "desc": {
-    "ko": "앱 아이콘 배지 점",
-    "en": "App-icon badge dots"
-   },
-   "file": "badgedots.html",
-   "version": 3,
-   "size": 49744,
-   "sha256": "8bccf7400d9fdccea3458d81c696ce7363448797dc62469cb5d915642532243d",
-   "accent": "#ff6ad5"
-  },
-  {
-   "id": "monopanel",
-   "no": 13,
-   "name": {
-    "ko": "Mono Panel",
-    "en": "Mono Panel"
-   },
-   "desc": {
-    "ko": "모노톤 패널",
-    "en": "Monochrome panel"
-   },
-   "file": "monopanel.html",
-   "version": 3,
-   "size": 51611,
-   "sha256": "0256f328a7a8e0a5f4f3ce1e8fb02c67fa0371f33ca908a96cf70fe0bbb6b274",
-   "accent": "#cfd6e6"
-  },
-  {
-   "id": "cyanduo",
-   "no": 14,
-   "name": {
-    "ko": "Cyan Duo",
-    "en": "Cyan Duo"
-   },
-   "desc": {
-    "ko": "시안 투톤",
-    "en": "Cyan two-tone"
-   },
-   "file": "cyanduo.html",
-   "version": 3,
-   "size": 52332,
-   "sha256": "c4109b0d23e2723615f72ca5b020bf2a8008ec31d459a3840541fbe719e45011",
-   "accent": "#2fe8ff"
-  },
-  {
-   "id": "racecluster",
-   "no": 15,
-   "name": {
-    "ko": "Race Cluster",
-    "en": "Race Cluster"
-   },
-   "desc": {
-    "ko": "레이싱 계기판",
-    "en": "Racing cluster"
-   },
-   "file": "racecluster.html",
-   "version": 3,
-   "size": 53511,
-   "sha256": "77627d1f5b12b93102407999b2cd873616a0a2f16b04f569cb99e4ee70a9c57d",
-   "accent": "#ff4d4d"
-  },
-  {
-   "id": "fighterhud",
-   "no": 16,
-   "name": {
-    "ko": "Fighter HUD",
-    "en": "Fighter HUD"
-   },
-   "desc": {
-    "ko": "전투기 HUD",
-    "en": "Fighter jet HUD"
-   },
-   "file": "fighterhud.html",
-   "version": 3,
-   "size": 54409,
-   "sha256": "95f64f65b1043f3999f6ec72ad3be8e993c9ed29d6e2318ccdd9ccfe5090d6c1",
-   "accent": "#7cf0c8"
-  },
-  {
-   "id": "paperlight",
-   "no": 17,
-   "name": {
-    "ko": "Paper Light",
-    "en": "Paper Light"
-   },
-   "desc": {
-    "ko": "밝은 종이 느낌",
-    "en": "Light paper look"
-   },
-   "file": "paperlight.html",
-   "version": 3,
-   "size": 51770,
-   "sha256": "4953284fb232a0827cdf97b42da28c0a00046d509ebb4ac7bdc9fa4187196fb9",
-   "accent": "#333844"
-  },
-  {
-   "id": "sonarradar",
-   "no": 18,
-   "name": {
-    "ko": "Sonar Radar",
-    "en": "Sonar Radar"
-   },
-   "desc": {
-    "ko": "소나 레이더 스캔",
-    "en": "Sonar radar sweep"
-   },
-   "file": "sonarradar.html",
-   "version": 3,
-   "size": 53758,
-   "sha256": "2423bc80095fd313f8cf59a8ef0ba0a1369ca672364ce9ae9607d0dbe2e003d3",
-   "accent": "#7cf0c8"
-  },
-  {
-   "id": "amberterminal",
-   "no": 19,
-   "name": {
-    "ko": "Amber Terminal",
-    "en": "Amber Terminal"
-   },
-   "desc": {
-    "ko": "앰버 터미널",
-    "en": "Amber terminal"
-   },
-   "file": "amberterminal.html",
-   "version": 3,
-   "size": 51731,
-   "sha256": "8daf3dce2819117e3204199a3477b2a39270a2267f0471df123ebab7c9e295bc",
-   "accent": "#ffb454"
-  },
-  {
-   "id": "rgbbars",
-   "no": 20,
-   "name": {
-    "ko": "RGB Bars",
-    "en": "RGB Bars"
-   },
-   "desc": {
-    "ko": "게이밍 RGB 바",
-    "en": "Gaming RGB bars"
-   },
-   "file": "rgbbars.html",
-   "version": 3,
-   "size": 50164,
-   "sha256": "b63e30582de29107a3047f400962c85703bda18748d5b61bc935918ea3349530",
-   "accent": "#a97cff"
-  }
- ]
+  "schema": 1,
+  "default": "tactical",
+  "maxInstalled": 20,
+  "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
+  "updated": "2026-12-11",
+  "designs": [
+    {
+      "id": "tactical",
+      "no": 1,
+      "name": {
+        "ko": "Tactical LCD",
+        "en": "Tactical LCD"
+      },
+      "desc": {
+        "ko": "또렷한 흑백 LCD 감성",
+        "en": "Crisp black-and-white LCD look"
+      },
+      "file": "tactical.html",
+      "version": 4,
+      "size": 50086,
+      "sha256": "67c303b3fd5a81d4162866cb44f5e53b285b0e4c0b0f9eea9c56349f98520221",
+      "accent": "#e8e8e8"
+    },
+    {
+      "id": "neon",
+      "no": 2,
+      "name": {
+        "ko": "Neon Green",
+        "en": "Neon Green"
+      },
+      "desc": {
+        "ko": "야간에 어울리는 형광 그린",
+        "en": "Glowing green for the night"
+      },
+      "file": "neon.html",
+      "version": 4,
+      "size": 49174,
+      "sha256": "8dbcfdc808c2c15626515332e1a4e6e00b07bd3fe5ee65d0517a47cfb9da3cde",
+      "accent": "#7dffb0"
+    },
+    {
+      "id": "daynight",
+      "no": 3,
+      "name": {
+        "ko": "Day / Night",
+        "en": "Day / Night"
+      },
+      "desc": {
+        "ko": "큼직한 숫자, 낮밤 테마 전환",
+        "en": "Big numbers, day/night themes"
+      },
+      "file": "daynight.html",
+      "version": 4,
+      "size": 49324,
+      "sha256": "d93c92c175dd4002f92f64398a3eb58b8b023e6a772ad80331ae844157d4e2b5",
+      "accent": "#d6256a"
+    },
+    {
+      "id": "rings",
+      "no": 4,
+      "name": {
+        "ko": "Ring Gauge",
+        "en": "Ring Gauge"
+      },
+      "desc": {
+        "ko": "링 게이지와 60초 그래프",
+        "en": "Ring gauges and a 60s graph"
+      },
+      "file": "rings.html",
+      "version": 4,
+      "size": 50627,
+      "sha256": "41ad8bd657a51b164ed0a9a055b2af9f10f2f8a7998fb14080a77409d57b024b",
+      "accent": "#e0912a"
+    },
+    {
+      "id": "atmos",
+      "no": 5,
+      "name": {
+        "ko": "Atmos",
+        "en": "Atmos"
+      },
+      "desc": {
+        "ko": "날씨 앱 같은 부드러운 화면",
+        "en": "A soft, weather-app style screen"
+      },
+      "file": "atmos.html",
+      "version": 4,
+      "size": 49902,
+      "sha256": "2dd6f875478b422fbf80b2e89e8691e8090f1aabbd20f4eac9f52a15e6424ffc",
+      "accent": "#4fb4d8"
+    },
+    {
+      "id": "cyberpunk",
+      "no": 6,
+      "name": {
+        "ko": "Cyberpunk",
+        "en": "Cyberpunk"
+      },
+      "desc": {
+        "ko": "네온 사이버펑크 계기판",
+        "en": "Neon cyberpunk cluster"
+      },
+      "file": "cyberpunk.html",
+      "version": 4,
+      "size": 50789,
+      "sha256": "e825ffce28bc80d3db2a92469a77796456099c985b177c15c57d3d886ffebcf6",
+      "accent": "#b46bff"
+    },
+    {
+      "id": "colortiles",
+      "no": 7,
+      "name": {
+        "ko": "Color Tiles",
+        "en": "Color Tiles"
+      },
+      "desc": {
+        "ko": "알록달록 컬러 타일",
+        "en": "Colorful tiles"
+      },
+      "file": "colortiles.html",
+      "version": 4,
+      "size": 49705,
+      "sha256": "fa501fe41da05a25a73953131d8c309ba27c38e7dadf1cb4a8d5ce682e4e55b8",
+      "accent": "#ff9f43"
+    },
+    {
+      "id": "greenlcd",
+      "no": 8,
+      "name": {
+        "ko": "Green LCD",
+        "en": "Green LCD"
+      },
+      "desc": {
+        "ko": "초록 7세그먼트 LCD",
+        "en": "Green 7-segment LCD"
+      },
+      "file": "greenlcd.html",
+      "version": 4,
+      "size": 49386,
+      "sha256": "0467395590a68fa385922107801ecd2724f7444091825db365e3d8302e0530c9",
+      "accent": "#9be15d"
+    },
+    {
+      "id": "chunky",
+      "no": 9,
+      "name": {
+        "ko": "Chunky",
+        "en": "Chunky"
+      },
+      "desc": {
+        "ko": "굵직한 큰 숫자",
+        "en": "Big chunky numbers"
+      },
+      "file": "chunky.html",
+      "version": 4,
+      "size": 50366,
+      "sha256": "800543fcaa323d9ba7121c32498b671dda17eac59737f79f1a1724fe8a68ff7a",
+      "accent": "#ffd166"
+    },
+    {
+      "id": "orangedial",
+      "no": 10,
+      "name": {
+        "ko": "Orange Dial",
+        "en": "Orange Dial"
+      },
+      "desc": {
+        "ko": "오렌지 다이얼 게이지",
+        "en": "Orange dial gauges"
+      },
+      "file": "orangedial.html",
+      "version": 4,
+      "size": 52521,
+      "sha256": "ce50513689bf3ad9cfbb8d2a63c061f47ccc68d863218648bfecea63446228e8",
+      "accent": "#ff7a2f"
+    },
+    {
+      "id": "skyslab",
+      "no": 11,
+      "name": {
+        "ko": "Sky Slab",
+        "en": "Sky Slab"
+      },
+      "desc": {
+        "ko": "하늘색 슬랩 위젯",
+        "en": "Sky-blue slab widgets"
+      },
+      "file": "skyslab.html",
+      "version": 4,
+      "size": 51329,
+      "sha256": "9cbb5d05a331c5933f3ffc080fedc8fde1c5d3e0301d5d702d301cdbf4a36607",
+      "accent": "#5bb8ff"
+    },
+    {
+      "id": "badgedots",
+      "no": 12,
+      "name": {
+        "ko": "Badge Dots",
+        "en": "Badge Dots"
+      },
+      "desc": {
+        "ko": "앱 아이콘 배지 점",
+        "en": "App-icon badge dots"
+      },
+      "file": "badgedots.html",
+      "version": 4,
+      "size": 49684,
+      "sha256": "245808122c1fb768cb468cb30282500b9d48b6716efee344f19d7e2c9999ec7a",
+      "accent": "#ff6ad5"
+    },
+    {
+      "id": "monopanel",
+      "no": 13,
+      "name": {
+        "ko": "Mono Panel",
+        "en": "Mono Panel"
+      },
+      "desc": {
+        "ko": "모노톤 패널",
+        "en": "Monochrome panel"
+      },
+      "file": "monopanel.html",
+      "version": 4,
+      "size": 51551,
+      "sha256": "12762771d1fa8005c6915e2df09a7def94d53d3084784041e96b3bdb820db939",
+      "accent": "#cfd6e6"
+    },
+    {
+      "id": "cyanduo",
+      "no": 14,
+      "name": {
+        "ko": "Cyan Duo",
+        "en": "Cyan Duo"
+      },
+      "desc": {
+        "ko": "시안 투톤",
+        "en": "Cyan two-tone"
+      },
+      "file": "cyanduo.html",
+      "version": 4,
+      "size": 52272,
+      "sha256": "cc76b0db2f53c7a2d3f57c69ecb3d7552e217c0bc90c1aad1394a8a11e727f0b",
+      "accent": "#2fe8ff"
+    },
+    {
+      "id": "racecluster",
+      "no": 15,
+      "name": {
+        "ko": "Race Cluster",
+        "en": "Race Cluster"
+      },
+      "desc": {
+        "ko": "레이싱 계기판",
+        "en": "Racing cluster"
+      },
+      "file": "racecluster.html",
+      "version": 4,
+      "size": 53451,
+      "sha256": "f4406cc38caf1f2dbcd662aa53a253a9efb89c022f86497f4fc0ea24c2b03bd6",
+      "accent": "#ff4d4d"
+    },
+    {
+      "id": "fighterhud",
+      "no": 16,
+      "name": {
+        "ko": "Fighter HUD",
+        "en": "Fighter HUD"
+      },
+      "desc": {
+        "ko": "전투기 HUD",
+        "en": "Fighter jet HUD"
+      },
+      "file": "fighterhud.html",
+      "version": 4,
+      "size": 54349,
+      "sha256": "7e2837423365cad96a6fb787f1654bd99cec20f60176ccadbd1692e309f72285",
+      "accent": "#7cf0c8"
+    },
+    {
+      "id": "paperlight",
+      "no": 17,
+      "name": {
+        "ko": "Paper Light",
+        "en": "Paper Light"
+      },
+      "desc": {
+        "ko": "밝은 종이 느낌",
+        "en": "Light paper look"
+      },
+      "file": "paperlight.html",
+      "version": 4,
+      "size": 51710,
+      "sha256": "7d11dae324ffea9fd9bbff8cbd25deb140f3b794c80511ad069ffd9157b9bdac",
+      "accent": "#333844"
+    },
+    {
+      "id": "sonarradar",
+      "no": 18,
+      "name": {
+        "ko": "Sonar Radar",
+        "en": "Sonar Radar"
+      },
+      "desc": {
+        "ko": "소나 레이더 스캔",
+        "en": "Sonar radar sweep"
+      },
+      "file": "sonarradar.html",
+      "version": 4,
+      "size": 53698,
+      "sha256": "8f1d7bd3eb63840b6a5224120b2ad288379f4ed066a71d108c3b297078cd7ea9",
+      "accent": "#7cf0c8"
+    },
+    {
+      "id": "amberterminal",
+      "no": 19,
+      "name": {
+        "ko": "Amber Terminal",
+        "en": "Amber Terminal"
+      },
+      "desc": {
+        "ko": "앰버 터미널",
+        "en": "Amber terminal"
+      },
+      "file": "amberterminal.html",
+      "version": 4,
+      "size": 51671,
+      "sha256": "3afa15ee58691009c91db62270c1b839aa86583f8b79df1f2806f993488ed693",
+      "accent": "#ffb454"
+    },
+    {
+      "id": "rgbbars",
+      "no": 20,
+      "name": {
+        "ko": "RGB Bars",
+        "en": "RGB Bars"
+      },
+      "desc": {
+        "ko": "게이밍 RGB 바",
+        "en": "Gaming RGB bars"
+      },
+      "file": "rgbbars.html",
+      "version": 4,
+      "size": 50104,
+      "sha256": "e2454289e1346cc45180be6e45955c1670aed424657559c413b1245858b798e4",
+      "accent": "#a97cff"
+    }
+  ]
 }
