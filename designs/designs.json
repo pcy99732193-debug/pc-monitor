@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "updated": "2026-12-10",
+  "default": "tactical",
+  "maxInstalled": 6,
+  "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
+  "designs": [
+    {
+      "id": "tactical",
+      "no": 1,
+      "name": {
+        "ko": "Tactical LCD",
+        "en": "Tactical LCD"
+      },
+      "desc": {
+        "ko": "또렷한 흑백 LCD 감성",
+        "en": "Crisp black-and-white LCD look"
+      },
+      "file": "tactical.html",
+      "version": 1,
+      "size": 18945,
+      "sha256": "377ab379794781dc76f7c6be1abdaad918c3b7158602086dc5d1bfc5251b9aa4",
+      "accent": "#e8e8e8"
+    },
+    {
+      "id": "neon",
+      "no": 2,
+      "name": {
+        "ko": "Neon Green",
+        "en": "Neon Green"
+      },
+      "desc": {
+        "ko": "야간에 어울리는 형광 그린",
+        "en": "Glowing green for the night"
+      },
+      "file": "neon.html",
+      "version": 1,
+      "size": 17876,
+      "sha256": "bdcd456ede27622c1c9d0d360b743b3321d07d5903863cdc2d9475fbb80fd26f",
+      "accent": "#7dffb0"
+    },
+    {
+      "id": "daynight",
+      "no": 3,
+      "name": {
+        "ko": "Day / Night",
+        "en": "Day / Night"
+      },
+      "desc": {
+        "ko": "큼직한 숫자, 낮밤 테마 전환",
+        "en": "Big numbers, day/night themes"
+      },
+      "file": "daynight.html",
+      "version": 1,
+      "size": 15875,
+      "sha256": "1478f6c905eba3a3d02bca59fb191439011365a546362873f6d0f12870c24974",
+      "accent": "#d6256a"
+    },
+    {
+      "id": "rings",
+      "no": 4,
+      "name": {
+        "ko": "Ring Gauge",
+        "en": "Ring Gauge"
+      },
+      "desc": {
+        "ko": "링 게이지와 60초 그래프",
+        "en": "Ring gauges and a 60s graph"
+      },
+      "file": "rings.html",
+      "version": 1,
+      "size": 18439,
+      "sha256": "09b261b129d703e9f685efb9aa19a729b94b32fcd27439895439a981187f180e",
+      "accent": "#e0912a"
+    },
+    {
+      "id": "atmos",
+      "no": 5,
+      "name": {
+        "ko": "Atmos",
+        "en": "Atmos"
+      },
+      "desc": {
+        "ko": "날씨 앱 같은 부드러운 화면",
+        "en": "A soft, weather-app style screen"
+      },
+      "file": "atmos.html",
+      "version": 1,
+      "size": 17920,
+      "sha256": "7f25fe557d1f2b2bf8a543bbbf0c84289271dfb546e2cd0206e2bc091c0613e3",
+      "accent": "#4fb4d8"
+    }
+  ]
+}
