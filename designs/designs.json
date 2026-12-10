@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-10",
   "default": "tactical",
-  "maxInstalled": 6,
+  "maxInstalled": 9,
   "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
   "designs": [
     {
