@@ -17,9 +17,9 @@
         "en": "Crisp black-and-white LCD look"
       },
       "file": "tactical.html",
-      "version": 5,
-      "size": 50306,
-      "sha256": "1e1e46bbbd2c571e3a651bd8291e40dc3e245d5f1833a65009f173c78b27c1b8",
+      "version": 6,
+      "size": 50533,
+      "sha256": "c7c5edec528811254330a217b86a79114197465c5d93600a25884e2e8073db74",
       "accent": "#e8e8e8"
     },
     {
@@ -34,9 +34,9 @@
         "en": "Glowing green for the night"
       },
       "file": "neon.html",
-      "version": 4,
-      "size": 49174,
-      "sha256": "8dbcfdc808c2c15626515332e1a4e6e00b07bd3fe5ee65d0517a47cfb9da3cde",
+      "version": 5,
+      "size": 49401,
+      "sha256": "52b29cae29b7bf84dc36b677b4708d7726bef5604fd4e2dff1ded0798f2389af",
       "accent": "#7dffb0"
     },
     {
@@ -51,9 +51,9 @@
         "en": "Big numbers, day/night themes"
       },
       "file": "daynight.html",
-      "version": 5,
-      "size": 49574,
-      "sha256": "d4295422d706a49b77434df3ac99de37c28d3ec98021ccd1cd945e363383fc0f",
+      "version": 6,
+      "size": 49801,
+      "sha256": "dde085c8fbe5c33701b623ddb93a681a94298cba63db295c2178d198f028daef",
       "accent": "#d6256a"
     },
     {
@@ -68,9 +68,9 @@
         "en": "Ring gauges and a 60s graph"
       },
       "file": "rings.html",
-      "version": 4,
-      "size": 50627,
-      "sha256": "41ad8bd657a51b164ed0a9a055b2af9f10f2f8a7998fb14080a77409d57b024b",
+      "version": 5,
+      "size": 50854,
+      "sha256": "b1f50e409cfa8742efd90b20bce6f1b0badaf240ed6e7115bce1b898459c9be8",
       "accent": "#e0912a"
     },
     {
@@ -85,9 +85,9 @@
         "en": "A soft, weather-app style screen"
       },
       "file": "atmos.html",
-      "version": 4,
-      "size": 49902,
-      "sha256": "2dd6f875478b422fbf80b2e89e8691e8090f1aabbd20f4eac9f52a15e6424ffc",
+      "version": 5,
+      "size": 50129,
+      "sha256": "2949a9e8677a2c7cb1f5a8562056182f37e623072046b7976d8a07bbece7c0b6",
       "accent": "#4fb4d8"
     },
     {
@@ -102,9 +102,9 @@
         "en": "Neon cyberpunk cluster"
       },
       "file": "cyberpunk.html",
-      "version": 4,
-      "size": 50789,
-      "sha256": "e825ffce28bc80d3db2a92469a77796456099c985b177c15c57d3d886ffebcf6",
+      "version": 5,
+      "size": 51016,
+      "sha256": "a9ce99d927c1b211f84f280e74763da48db634dc0ba8481319ef0652cb873aeb",
       "accent": "#b46bff"
     },
     {
@@ -119,9 +119,9 @@
         "en": "Colorful tiles"
       },
       "file": "colortiles.html",
-      "version": 4,
-      "size": 49705,
-      "sha256": "fa501fe41da05a25a73953131d8c309ba27c38e7dadf1cb4a8d5ce682e4e55b8",
+      "version": 5,
+      "size": 49932,
+      "sha256": "c765b60707b445e0bb88384e3a40e25a2f1f5169187e5e2861cb58061194c3d7",
       "accent": "#ff9f43"
     },
     {
@@ -136,9 +136,9 @@
         "en": "Green 7-segment LCD"
       },
       "file": "greenlcd.html",
-      "version": 4,
-      "size": 49386,
-      "sha256": "0467395590a68fa385922107801ecd2724f7444091825db365e3d8302e0530c9",
+      "version": 5,
+      "size": 49613,
+      "sha256": "e703c05c11c6ee06e04f85f0028490695312597180c8464d5ecc7d7f91393c96",
       "accent": "#9be15d"
     },
     {
@@ -153,9 +153,9 @@
         "en": "Big chunky numbers"
       },
       "file": "chunky.html",
-      "version": 4,
-      "size": 50366,
-      "sha256": "800543fcaa323d9ba7121c32498b671dda17eac59737f79f1a1724fe8a68ff7a",
+      "version": 5,
+      "size": 50593,
+      "sha256": "63131d123fb947c320039329b4686c67fba68ab74fa70a58e6b0b0189773462e",
       "accent": "#ffd166"
     },
     {
@@ -170,9 +170,9 @@
         "en": "Orange dial gauges"
       },
       "file": "orangedial.html",
-      "version": 4,
-      "size": 52521,
-      "sha256": "ce50513689bf3ad9cfbb8d2a63c061f47ccc68d863218648bfecea63446228e8",
+      "version": 5,
+      "size": 52748,
+      "sha256": "bd6176e67cb1acca1c7e0d0d2767863bac67802f2a2191886572cc3d22e5045d",
       "accent": "#ff7a2f"
     },
     {
@@ -187,9 +187,9 @@
         "en": "Sky-blue slab widgets"
       },
       "file": "skyslab.html",
-      "version": 4,
-      "size": 51329,
-      "sha256": "9cbb5d05a331c5933f3ffc080fedc8fde1c5d3e0301d5d702d301cdbf4a36607",
+      "version": 5,
+      "size": 51556,
+      "sha256": "bbed48f40b95e899572f1b610c1a291c41e4201e07c8c64f62055ec116a7e28b",
       "accent": "#5bb8ff"
     },
     {
@@ -204,9 +204,9 @@
         "en": "App-icon badge dots"
       },
       "file": "badgedots.html",
-      "version": 4,
-      "size": 49684,
-      "sha256": "245808122c1fb768cb468cb30282500b9d48b6716efee344f19d7e2c9999ec7a",
+      "version": 5,
+      "size": 49911,
+      "sha256": "6cc9e35c2ea6bafcdd0032aca03d835fa237c5e59cbf8bec0942e91f4313d362",
       "accent": "#ff6ad5"
     },
     {
@@ -221,9 +221,9 @@
         "en": "Monochrome panel"
       },
       "file": "monopanel.html",
-      "version": 4,
-      "size": 51551,
-      "sha256": "12762771d1fa8005c6915e2df09a7def94d53d3084784041e96b3bdb820db939",
+      "version": 5,
+      "size": 51778,
+      "sha256": "6e109a303762e1f2d27a5c0194d40e79468f815ef680aff3546aa3c54a8ade05",
       "accent": "#cfd6e6"
     },
     {
@@ -238,9 +238,9 @@
         "en": "Cyan two-tone"
       },
       "file": "cyanduo.html",
-      "version": 4,
-      "size": 52272,
-      "sha256": "cc76b0db2f53c7a2d3f57c69ecb3d7552e217c0bc90c1aad1394a8a11e727f0b",
+      "version": 5,
+      "size": 52499,
+      "sha256": "865f655ca01c3158e80df923e789356ca97649d94493ea90f459a904b4366181",
       "accent": "#2fe8ff"
     },
     {
@@ -255,9 +255,9 @@
         "en": "Racing cluster"
       },
       "file": "racecluster.html",
-      "version": 4,
-      "size": 53451,
-      "sha256": "f4406cc38caf1f2dbcd662aa53a253a9efb89c022f86497f4fc0ea24c2b03bd6",
+      "version": 5,
+      "size": 53678,
+      "sha256": "727e979eb4fd8e0ac564b70f401a9dcd9ce2c7b8fe5ccb756a6ff4c6b2a9c3ec",
       "accent": "#ff4d4d"
     },
     {
@@ -272,9 +272,9 @@
         "en": "Fighter jet HUD"
       },
       "file": "fighterhud.html",
-      "version": 5,
-      "size": 54387,
-      "sha256": "ce664d728d1063f7038984d698142a3d058a8a5e97d8e6e9eecbd2bc906f706f",
+      "version": 6,
+      "size": 54614,
+      "sha256": "824d3523f0b8c628445f02199b496703a21850118254d41504b9892ed62549eb",
       "accent": "#7cf0c8"
     },
     {
@@ -289,9 +289,9 @@
         "en": "Light paper look"
       },
       "file": "paperlight.html",
-      "version": 4,
-      "size": 51710,
-      "sha256": "7d11dae324ffea9fd9bbff8cbd25deb140f3b794c80511ad069ffd9157b9bdac",
+      "version": 5,
+      "size": 51937,
+      "sha256": "cf64c2e10924d3b2538cad25aa68b5fc15681e79d0687fd1a150d6880705d2cd",
       "accent": "#333844"
     },
     {
@@ -306,9 +306,9 @@
         "en": "Sonar radar sweep"
       },
       "file": "sonarradar.html",
-      "version": 4,
-      "size": 53698,
-      "sha256": "8f1d7bd3eb63840b6a5224120b2ad288379f4ed066a71d108c3b297078cd7ea9",
+      "version": 5,
+      "size": 53925,
+      "sha256": "7466d9a346c05ea2c3239fc1dae5019c3fb6e7d084e4c46134a1ef137b7c6aaa",
       "accent": "#7cf0c8"
     },
     {
@@ -323,9 +323,9 @@
         "en": "Amber terminal"
       },
       "file": "amberterminal.html",
-      "version": 4,
-      "size": 51671,
-      "sha256": "3afa15ee58691009c91db62270c1b839aa86583f8b79df1f2806f993488ed693",
+      "version": 5,
+      "size": 51898,
+      "sha256": "61aef10784643b399ba40db83503812af95b646f6595eee58d193b7d9724cbc3",
       "accent": "#ffb454"
     },
     {
@@ -340,9 +340,9 @@
         "en": "Gaming RGB bars"
       },
       "file": "rgbbars.html",
-      "version": 4,
-      "size": 50104,
-      "sha256": "e2454289e1346cc45180be6e45955c1670aed424657559c413b1245858b798e4",
+      "version": 5,
+      "size": 50331,
+      "sha256": "6d1da4a4a4db96272236c2150decd8b0fe747203d8d7d87cb1c0ed9c853d772c",
       "accent": "#a97cff"
     }
   ]

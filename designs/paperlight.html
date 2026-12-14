@@ -421,10 +421,11 @@ $('#czclose').addEventListener('click',function(){$('#pp').classList.remove('on'
 $('#czreset').addEventListener('click',function(){sel=SL.map(function(){return null});apply(null);save();draw()});
 if(sel.some(function(x){return x}))apply(sel);
 /* orientation */
-var sl=$('#sl'),sp=$('#sp'),o=g(OK),q=(location.search.match(/[?&]o=([pl])/)||[])[1];if(q)o=q;
+var sl=$('#sl'),sp=$('#sp'),o=null,q=(location.search.match(/[?&]o=([pl])/)||[])[1];if(q)o=q;
 function isP(){return o?o=='p':(window.innerHeight>window.innerWidth*1.1)}
 function setO(){var p=isP();document.documentElement.dataset.o=p?'p':'l';sl.media=p?'not all':'all';sp.media=p?'all':'not all'}
 $('#rot').addEventListener('click',function(){o=isP()?'l':'p';sv(OK,o);setO()});
-window.addEventListener('resize',function(){if(!o)setO()});setO();
+var lastP=(window.innerHeight>window.innerWidth*1.1);function onRz(){var np=(window.innerHeight>window.innerWidth*1.1);if(np!==lastP){lastP=np;o=null;sv(OK,null)}setO()}
+window.addEventListener('resize',onRz);window.addEventListener('orientationchange',function(){setTimeout(onRz,250)});setO();
 })();
 </script></body></html>
