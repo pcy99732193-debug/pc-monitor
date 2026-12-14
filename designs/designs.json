@@ -3,7 +3,7 @@
   "default": "tactical",
   "maxInstalled": 20,
   "baseUrl": "https://raw.githubusercontent.com/pcy99732193-debug/pc-monitor/main/designs/",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "designs": [
     {
       "id": "tactical",
@@ -17,9 +17,9 @@
         "en": "Crisp black-and-white LCD look"
       },
       "file": "tactical.html",
-      "version": 4,
-      "size": 50086,
-      "sha256": "67c303b3fd5a81d4162866cb44f5e53b285b0e4c0b0f9eea9c56349f98520221",
+      "version": 5,
+      "size": 50306,
+      "sha256": "1e1e46bbbd2c571e3a651bd8291e40dc3e245d5f1833a65009f173c78b27c1b8",
       "accent": "#e8e8e8"
     },
     {
@@ -51,9 +51,9 @@
         "en": "Big numbers, day/night themes"
       },
       "file": "daynight.html",
-      "version": 4,
-      "size": 49324,
-      "sha256": "d93c92c175dd4002f92f64398a3eb58b8b023e6a772ad80331ae844157d4e2b5",
+      "version": 5,
+      "size": 49574,
+      "sha256": "d4295422d706a49b77434df3ac99de37c28d3ec98021ccd1cd945e363383fc0f",
       "accent": "#d6256a"
     },
     {
@@ -272,9 +272,9 @@
         "en": "Fighter jet HUD"
       },
       "file": "fighterhud.html",
-      "version": 4,
-      "size": 54349,
-      "sha256": "7e2837423365cad96a6fb787f1654bd99cec20f60176ccadbd1692e309f72285",
+      "version": 5,
+      "size": 54387,
+      "sha256": "ce664d728d1063f7038984d698142a3d058a8a5e97d8e6e9eecbd2bc906f706f",
       "accent": "#7cf0c8"
     },
     {
